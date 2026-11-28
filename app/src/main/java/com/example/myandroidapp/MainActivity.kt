@@ -13,7 +13,7 @@ class MainActivity : AppCompatActivity() {
         val ImageView = ImageView(this).apply {
             setImageResource(R.drawable.pong_hg)
             scaleType = ImageView.ScaleType.CENTER_CROP
-            LayoutParams = FrameLayout.LayoutParams(
+            layoutParams = FrameLayout.LayoutParams(
                 FrameLayout.LayoutParams.MATCH_PARENT,
                 FrameLayout.LayoutParams.MATCH_PARENT,
                 Gravity.CENTER)}
