@@ -7,8 +7,8 @@ import android.vidget.ImageView
 import androidx.appcompat.app.AppCompatActivity
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(avedInstanceState)
-        val rootLayout = ImageView(this).apply {
+        super.onCreate(savedInstanceState)
+        val rootLayout = FrameLayout(this).apply {
             setBackgroundColor(Color.parseColor('#121212'))}
         val ImageView = ImageView(this).apply {
             setImageResource(R.drawable.pong_hg)
