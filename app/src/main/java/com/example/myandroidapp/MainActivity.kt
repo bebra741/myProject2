@@ -19,9 +19,3 @@ class MainActivity : AppCompatActivity() {
                 Gravity.CENTER)}
         rootLayout.addView(ImageView)
         setContentView(rootLayout)}}
-    
-            
-  
-
-
-
