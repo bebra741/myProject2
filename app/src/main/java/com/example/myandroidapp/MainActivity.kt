@@ -2,8 +2,8 @@ package com.example.myandroidapp
 import android.graphics.Color
 import android.os.Bundle
 import android.view.Gravity
-import android.vidget.FrameLayout
-import android.vidget.ImageView
+import android.widget.FrameLayout
+import android.widget.ImageView
 import androidx.appcompat.app.AppCompatActivity
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
